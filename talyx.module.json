@@ -1,0 +1,29 @@
+{
+  "manifestVersion": 5,
+  "id": "assetfeed",
+  "name": "AssetFeed",
+  "version": "0.1.0",
+  "description": "Daily mentions and sentiment of crypto and US stocks from AssetFeed, as a market data source for Market.",
+  "entries": {"backend": "backend.entry"},
+  "requires": {"market": {}},
+  "provides": {
+    "market.data_source": [
+      {
+        "id": "assetfeed",
+        "descriptor": {
+          "name": "AssetFeed mentions and sentiment",
+          "sourceIds": ["assetfeed"],
+          "kinds": ["bars"],
+          "assetClasses": ["crypto", "equity"],
+          "credentials": "optional",
+          "paid": false,
+          "supports": ["catalog", "history", "configure"],
+          "attribution": "Data from AssetFeed (assetfeed.com)",
+          "settings": [
+            {"name": "api_key", "label": "AssetFeed API key", "type": "string", "secret": true, "required": true}
+          ]
+        }
+      }
+    ]
+  }
+}

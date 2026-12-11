@@ -1,0 +1,62 @@
+[
+  {
+    "symbol": "BTC",
+    "class": "crypto",
+    "identifier": "bitcoin",
+    "name": "Bitcoin"
+  },
+  {
+    "symbol": "ETH",
+    "class": "crypto",
+    "identifier": "ethereum",
+    "name": "Ethereum"
+  },
+  {
+    "symbol": "AAPL",
+    "class": "stock",
+    "identifier": "AAPL",
+    "name": "Apple Inc."
+  },
+  {
+    "symbol": "SOL",
+    "class": "crypto",
+    "identifier": "solana",
+    "name": "Solana"
+  },
+  {
+    "symbol": "DOGE",
+    "class": "crypto",
+    "identifier": "dogecoin",
+    "name": "Dogecoin"
+  },
+  {
+    "symbol": "ADA",
+    "class": "crypto",
+    "identifier": "cardano",
+    "name": "Cardano"
+  },
+  {
+    "symbol": "TRX",
+    "class": "crypto",
+    "identifier": "tron",
+    "name": "TRON"
+  },
+  {
+    "symbol": "MSFT",
+    "class": "stock",
+    "identifier": "MSFT",
+    "name": "Microsoft"
+  },
+  {
+    "symbol": "TSLA",
+    "class": "stock",
+    "identifier": "TSLA",
+    "name": "Tesla"
+  },
+  {
+    "symbol": "NVDA",
+    "class": "stock",
+    "identifier": "NVDA",
+    "name": "Nvidia"
+  }
+]
