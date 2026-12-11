@@ -320,3 +320,9 @@ def test_an_answer_about_the_asked_asset_passes_whatever_the_letter_case(api):
     api.answers["mentions"] = (200, chart("mentions", {today - timedelta(days=1): 100}))
     columns = run(entry.history(history_value("AAPL"), make_call()))["columns"]
     assert columns["close"] == ["40"]
+
+
+def test_the_package_carries_the_contract_talyx_reads_on_install():
+    manifest = json.loads((ROOT / "talyx.module.json").read_text(encoding="utf-8"))
+    contract = json.loads((ROOT / "public" / "contract.json").read_text(encoding="utf-8"))
+    assert contract["module"] == manifest["id"]
