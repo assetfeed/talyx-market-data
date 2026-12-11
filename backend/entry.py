@@ -179,7 +179,7 @@ def build_columns(index: list[tuple[date, Decimal]], mentions: list[tuple[date, 
 async def describe(value: dict, call) -> dict:
     return {"rows": [{"scope": {"venues": [VENUE_ID]}, "kind": "bars",
                       "periods": [{"timeframe": "1d", "depth": f"P{MAX_DAYS}D", "requestRows": MAX_DAYS}],
-                      "live": "none", "liveLimit": None, "publishDelay": None, "historyRole": "recent_only",
+                      "live": "none", "liveLimit": None, "publishDelay": None, "historyRole": "bulk",
                       "delisted": False, "pointInTime": False}],
             "concurrency": 1, "requestsPerMinute": 10, "plan": None, "requestsPerDay": None,
             "subscriptionsPerConnection": None}
