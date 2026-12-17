@@ -15,7 +15,7 @@
           "sourceIds": ["assetfeed"],
           "kinds": ["bars"],
           "assetClasses": ["crypto", "equity"],
-          "credentials": "optional",
+          "credentials": "required",
           "paid": false,
           "supports": ["catalog", "history", "configure"],
           "attribution": "Data from AssetFeed (assetfeed.com)",

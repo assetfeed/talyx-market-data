@@ -294,7 +294,7 @@ def test_the_manifest_declares_what_the_module_answers():
     descriptor = manifest["provides"]["market.data_source"][0]["descriptor"]
     assert descriptor["sourceIds"] == [entry.SOURCE_ID]
     assert {"catalog", "history", "configure"} <= set(descriptor["supports"])
-    assert descriptor["credentials"] == "optional"
+    assert descriptor["credentials"] == "required"
     assert descriptor["settings"][0]["name"] == entry.KEY_NAME
     assert descriptor["settings"][0]["secret"] is True
     assert manifest["provides"]["market.data_source"][0]["id"] == entry.SOURCE_ID

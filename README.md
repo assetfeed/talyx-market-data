@@ -32,7 +32,7 @@ Each user uses their own key. It is kept in TALYX's secret storage and is only s
 
 - The asset list is in `backend/assets.json`. To add an asset, add a line with the symbol, the class (`crypto` or `stock`) and the identifier AssetFeed uses for it (`bitcoin`, `AAPL`).
 - Reading the history of one asset makes two requests to the AssetFeed API, one for the index and one for the mentions. Answers are kept in memory for six hours, because the data is daily.
-- The module works without a key being checked at start-up (`credentials` is `optional`) because of the Market restart issue described in [TALYX issue 4](https://github.com/TalyxTerminal/TalyxTerminal/issues/4). It will move to `required` when that is fixed.
+- The module declares its key as `required`. Use TALYX 0.3.5 or newer: older versions forget that the key is set after a restart ([TALYX issue 4](https://github.com/TalyxTerminal/TalyxTerminal/issues/4)).
 
 ## Tests
 
